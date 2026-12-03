@@ -274,19 +274,19 @@ SUPPORTERS = [
      "Haiti forces say Carrefour is secured", "AP"),
 ]
 
-# Big-numbers strip: Thursday 3 December 2026 official closes.
+# Big-numbers strip: every number is tied to a story in this image (Option B).
 # direction: "up", "down" or "flat".
 BIGNUMS = [
     ("BITCOIN", "$51,956", "\u25bc 11.9%", "down"),
     ("BRENT", "~$93.09", "\u25bc ~2.5%", "down"),
     ("GOLD", "$3,753.50", "\u25b2 2.1%", "up"),
-    ("S&P 500", "~7,379", "\u25bc ~0.3%", "down"),
+    ("NEPAL DEAD", "3,915", "", "flat"),
     ("NIKKEI", "61,609.90", "\u25b2 1.61%", "up"),
-    ("SENSEX", "83,367.37", "\u25bc 0.31%", "down"),
+    ("GAZA TENTS", "20,000", "", "flat"),
     ("YEN / $", "~160.83", "", "flat"),
     ("US 10-YEAR", "5.08%", "", "flat"),
-    ("FTSE", "10,926.52", "\u25b2 0.02%", "up"),
-    ("BOVESPA", "~170,770", "\u25bc ~1.08%", "down"),
+    ("INDIA SEATS", "850", "", "flat"),
+    ("DOUGLASS WR", "49.47", "", "flat"),
 ]
 
 TIMELINE = [
