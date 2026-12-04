@@ -938,20 +938,20 @@ PANEL_H = 127
 PANEL_X = [16, 265, 515, 764]
 PANEL_W = [243, 244, 243, 244]
 
-MAP_X, MAP_Y, MAP_W, MAP_H = 16, 688, 324, 185
+MAP_X, MAP_Y, MAP_W, MAP_H = 16, 689, 324, 185
 SUP_X = [348, 570, 792]
 SUP_W = [214, 214, 216]
-SUP_Y, SUP_ROW = 688, 24
+SUP_Y, SUP_ROW = 689, 24
 
 
 def draw_masthead(d):
     d.text((MX, 11), "THE WORLD IN ONE DAY", font=F(12, True), fill=RED)
     cw = d.textlength(COUNTS_LINE, font=F(11, True))
     d.text((W - MX - cw, 11), COUNTS_LINE, font=F(11, True), fill=INK)
-    centre(d, W // 2, 22, "THURSDAY 3 DECEMBER 2026", F(40, True), NAVY)
+    centre(d, W // 2, 24, "THURSDAY 3 DECEMBER 2026", F(40, True), NAVY)
 
 
-def draw_strip(d, y=76, h=38):
+def draw_strip(d, y=72, h=38):
     d.rectangle([MX, y, W - MX - 1, y + h - 1], fill=STRIP_BG)
     cell = CW / len(BIGNUMS)
     for i, (label, value, change, direction) in enumerate(BIGNUMS):
@@ -968,7 +968,7 @@ def draw_strip(d, y=76, h=38):
         centre(d, cx, y + 24, label, F(9, True), GREY)
 
 
-def draw_legend(d, y=120, h=15):
+def draw_legend(d, y=116, h=15):
     """Sub-region boxes, justified to the full content width."""
     items = []
     total_nat = 0
@@ -989,7 +989,7 @@ def draw_legend(d, y=120, h=15):
         x += w + 4
 
 
-def draw_timeline(d, y=140):
+def draw_timeline(d, y=136):
     d.rectangle([MX, y + 2, MX + 3, y + 22], fill=RED)
     lx = MX + 10
     d.text((lx, y + 6), "THURSDAY", font=F(11, True), fill=NAVY)
@@ -1152,20 +1152,20 @@ def draw_pin_list(d, x, y, width):
 
 def draw_band(d):
     # titles
-    d.text((MAP_X, 671), "WHERE IT HAPPENED", font=F(12, True), fill=INK)
+    d.text((MAP_X, 672), "WHERE IT HAPPENED", font=F(12, True), fill=INK)
     tw = d.textlength("WHERE IT HAPPENED", font=F(12, True))
-    d.text((MAP_X + tw, 674), " Pin mark #1 \u2013 11", font=F(9),
+    d.text((MAP_X + tw, 675), " Pin mark #1 \u2013 11", font=F(9),
            fill=GREY)
     sx = SUP_X[0]
-    d.text((sx, 671), "ALSO ON THURSDAY 3 DECEMBER 2026", font=F(12, True),
+    d.text((sx, 672), "ALSO ON THURSDAY 3 DECEMBER 2026", font=F(12, True),
            fill=INK)
     tw = d.textlength("ALSO ON THURSDAY 3 DECEMBER 2026", font=F(12, True))
-    d.text((sx + tw, 674), "  Each with its source", font=F(9), fill=GREY)
+    d.text((sx + tw, 675), "  Each with its source", font=F(9), fill=GREY)
     # map + pins
     draw_map(d)
     draw_pin_list(d, MAP_X, MAP_Y + MAP_H + 6, MAP_W)
     # "Other stories" line, vertically aligned with supporter #21
-    d.text((MAP_X, 911), "Other stories #12 \u2013 41 \u2192", font=F(9, True),
+    d.text((MAP_X, 912), "Other stories #12 \u2013 41 \u2192", font=F(9, True),
            fill=RED)
     # supporters
     for num, place, region, sent, src in SUPPORTERS:
@@ -1243,7 +1243,7 @@ def draw_rich_paragraph(d, segments, x, y, width, size, line_h):
 
 
 def draw_mastfoot(d):
-    dc_y = 950
+    dc_y = 946
     lines = draw_rich_paragraph(d, DATECHECK, MX + 8, dc_y, CW, 9, 12)
     # Date Check box: thin border hugging the text, 7px even padding
     # (matches news-29: box top = dc_y - 7, bottom = dc_y + lines*12 + 7).
@@ -1251,7 +1251,7 @@ def draw_mastfoot(d):
                          dc_y + len(lines) * 12 + 7],
                         radius=4, outline=CARD_BD, width=1)
     # HOW SURE row
-    y = 988
+    y = 985
     d.rectangle([MX, y, MX + 3, y + 24], fill=RED)
     lx = MX + 10
     d.text((lx, y + 6), "HOW SURE", font=F(11, True), fill=NAVY)
